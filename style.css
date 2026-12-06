@@ -1227,12 +1227,11 @@ ul {
 
 /* Feedback */
 
-.signup-message {
-  min-height: 1.5em;
-  margin: 16px 0 0;
-
-  font-size: 14px;
-  line-height: 1.5;
+#signup-message {
+  margin: 20px 0 0;
+  color: var(--color-text);
+  font-size: 15px;
+  text-align: center;
 }
 
 .signup-message.success {
