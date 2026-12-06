@@ -52,6 +52,57 @@
           >
         </div>
       </section>
+      
+<section class="signup-section">
+  <div class="signup-content">
+    <span class="download-label">VÆR BLANDT DE FØRSTE</span>
+    <h2>Få besked, når vi er klar!</h2>
+    <p>
+      Glæder du dig til at prøve Awesome Garn? Tilmeld dig med din e-mail,
+      så giver vi dig besked, så snart programmet er klar til download.
+    </p>
+
+    <form
+      class="signup-form"
+      action="https://formspree.io/f/DIT_FORM_ID"
+      method="POST"
+    >
+      <input
+        type="hidden"
+        name="_subject"
+        value="Ny tilmelding til Awesome Garn"
+      />
+
+      <label for="signup-email">Din e-mailadresse</label>
+      <div class="signup-input-group">
+        <input
+          type="email"
+          id="signup-email"
+          name="email"
+          placeholder="din@email.dk"
+          autocomplete="email"
+          required
+        />
+        <button type="submit" class="button">
+          Tilmeld mig
+        </button>
+      </div>
+
+      <label class="signup-consent">
+        <input type="checkbox" name="consent" value="yes" required />
+        <span>
+          Jeg accepterer at modtage en e-mail, når Awesome Garn er klar
+          til download.
+        </span>
+      </label>
+    </form>
+
+    <small class="signup-note">
+      Du modtager kun en besked, når programmet er klar.
+    </small>
+  </div>
+</section>
+
     </main>
     <footer>
       <a class="footer-brand" href="index.html"
