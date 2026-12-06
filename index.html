@@ -1,126 +1,473 @@
 <!doctype html>
 <html lang="da">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Awesome Garn – få styr på dit garnlager. Registrér, filtrér og få overblik over dit garn ét sted.">
-  <title>Awesome Garn – Hold styr på dit garn</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Awesome Garn forside">
-      <img src="assets/Top logo.png" alt="Awesome Garn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta name="theme-color" content="#FCEBE5" />
+    <meta
+      name="description"
+      content="Awesome Garn – få styr på dit garnlager. Registrér, filtrér og få overblik over dit garn ét sted."
+    />
+
+    <title>Awesome Garn – Hold styr på dit garn</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">
+      Spring til hovedindhold
     </a>
-<nav aria-label="Hovednavigation">
-      <a class="active" href="index.html">Forside</a>
-    <a href="download.html">Download programmet</a>
-</nav>
-  </header>
 
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <span class="overblik"><i></i> Dit garn. Dit overblik.</span>
-        <h1>Garnlageret samlet <em>ét sted.</em></h1>
-        <p class="hero-lead">Med Awesome Garn kan du nemt registrere, organisere og holde styr på dit garn. Få overblik over farver, materialer, mængder og meget mere – så du altid ved, hvad du har på hylderne.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="download.html">Hent Awesome Garn <span>↓</span></a>
-          <a class="text-link" href="#funktioner">Udforsk funktionerne <span>→</span></a>
+    <!-- Header og navigation -->
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Awesome Garn – forsiden">
+        <img src="assets/Top logo.png" alt="Awesome Garn" />
+      </a>
+
+      <nav class="main-navigation" aria-label="Hovednavigation">
+        <a href="index.html" aria-current="page">Forside</a>
+        <a href="download.html">Download programmet</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <span class="overblik">
+            <span class="status-dot" aria-hidden="true"></span>
+            Dit garn. Dit overblik.
+          </span>
+
+          <h1 id="hero-title">
+            Garnlageret samlet <em>ét sted.</em>
+          </h1>
+
+          <p class="hero-lead">
+            Med Awesome Garn kan du nemt registrere, organisere og holde styr
+            på dit garn. Få overblik over farver, materialer, mængder og meget
+            mere – så du altid ved, hvad du har på hylderne.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button primary" href="download.html">
+              Hent Awesome Garn
+              <span aria-hidden="true">↓</span>
+            </a>
+
+            <a class="text-link" href="#funktioner">
+              Udforsk funktionerne
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <ul class="hero-points" aria-label="Fordele">
+            <li>
+              <span aria-hidden="true">✓</span>
+              Saml dit garn ét sted
+            </li>
+            <li>
+              <span aria-hidden="true">✓</span>
+              Find hurtigt det, du søger
+            </li>
+          </ul>
         </div>
-        <div class="hero-points">
-          <span><b>✓</b> Saml dit garn ét sted</span>
-          <span><b>✓</b> Find hurtigt det, du søger</span>
+
+        <div class="hero-visual">
+          <span class="visual-glow" aria-hidden="true"></span>
+
+          <figure class="screenshot-frame">
+            <div class="window-bar" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <small>AWESOME GARN</small>
+            </div>
+
+            <img
+              src="assets/overview.png"
+              alt="Skærmbillede af Awesome Garns garnoversigt"
+            />
+          </figure>
+
+          <aside class="floating-note">
+            <span class="note-icon" aria-hidden="true">✳</span>
+
+            <span>
+              <strong>Få styr på samlingen</strong>
+              <small>Alle dine garner samlet</small>
+            </span>
+          </aside>
+
+          <span class="floating-yarn yarn-one" aria-hidden="true">🧶</span>
+          <span class="floating-yarn yarn-two" aria-hidden="true">🧶</span>
         </div>
-      </div>
-      <div class="hero-visual">
-        <div class="visual-glow"></div>
-        <div class="screenshot-frame">
-          <div class="window-bar"><span></span><span></span><span></span><small>AWESOME GARN</small></div>
-          <img src="assets/overview.png" alt="Skærmbillede af Awesome Garns garnoversigt">
+      </section>
+
+      <!-- Programmets hovedfunktioner -->
+      <section class="trust-strip" aria-label="Programmets hovedfunktioner">
+        <p>ET ENKELT VÆRKTØJ TIL GARNENTUSIASTER</p>
+
+        <ul>
+          <li>- Registrér</li>
+          <li>- Organisér</li>
+          <li>- Få overblik</li>
+        </ul>
+      </section>
+
+      <!-- Introduktion -->
+      <section
+        class="intro section"
+        id="om-programmet"
+        aria-labelledby="intro-title"
+      >
+        <p class="section-kicker">MØD AWESOME GARN</p>
+
+        <div class="intro-grid">
+          <h2 id="intro-title">
+            Et bedre overblik.<br />
+            <em>Mere plads til kreativitet.</em>
+          </h2>
+
+          <div class="intro-text">
+            <p>
+              Har du garn liggende i mange forskellige farver, kvaliteter og
+              mængder? Awesome Garn hjælper dig med at holde styr på din samling
+              i et samlet garnregister.
+            </p>
+
+            <p>
+              Registrér de oplysninger, der betyder noget for dig, og brug
+              søgning og filtre til hurtigt at finde det garn, der passer til
+              dit næste projekt.
+            </p>
+          </div>
         </div>
-        <div class="floating-note">
-          <span class="note-icon">✳</span>
-          <div><strong>Få styr på samlingen</strong><small>Alle dine garner samlet</small></div>
+      </section>
+
+      <!-- Funktioner -->
+      <section
+        class="features section"
+        id="funktioner"
+        aria-labelledby="features-title"
+      >
+        <header class="section-heading">
+          <div>
+            <p class="section-kicker">FUNKTIONER</p>
+
+            <h2 id="features-title">
+              Alt dit garn.<br />
+              <em>Ét samlet overblik.</em>
+            </h2>
+          </div>
+
+          <p>
+            De vigtigste værktøjer til at organisere din garnsamling – samlet i
+            ét program.
+          </p>
+        </header>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <header class="feature-top">
+              <span class="feature-number">01 / OVERBLIK</span>
+              <span class="feature-symbol" aria-hidden="true">▤</span>
+            </header>
+
+            <h3>Se hele din samling</h3>
+
+            <p>
+              Få en samlet oversigt over dine garner med oplysninger om farve,
+              vægt, længde, materiale, producent, pindestørrelse og
+              vaskeanvisning.
+            </p>
+
+            <figure>
+              <img
+                src="assets/overview.png"
+                alt="Garnoversigten i Awesome Garn"
+                loading="lazy"
+              />
+            </figure>
+          </article>
+
+          <article class="feature-card">
+            <header class="feature-top">
+              <span class="feature-number">02 / REGISTRERING</span>
+              <span class="feature-symbol" aria-hidden="true">＋</span>
+            </header>
+
+            <h3>Registrér garn nemt</h3>
+
+            <p>
+              Tilføj nye garner med en enkel formular. Udfyld de obligatoriske
+              oplysninger, og tilføj ekstra detaljer, når du har dem.
+            </p>
+
+            <figure>
+              <img
+                src="assets/add-yarn.png"
+                alt="Formular til registrering af garn"
+                loading="lazy"
+              />
+            </figure>
+          </article>
+
+          <article class="feature-card">
+            <header class="feature-top">
+              <span class="feature-number">03 / FILTRERING</span>
+              <span class="feature-symbol" aria-hidden="true">⌕</span>
+            </header>
+
+            <h3>Find præcis det garn</h3>
+
+            <p>
+              Brug søgning og filtre til at finde garn efter blandt andet farve,
+              materiale, producent og pindetykkelse.
+            </p>
+
+            <figure>
+              <img
+                src="assets/filtering.png"
+                alt="Filtrering af garn i programmet"
+                loading="lazy"
+              />
+            </figure>
+          </article>
+
+          <article class="feature-card">
+            <header class="feature-top">
+              <span class="feature-number">04 / STATISTIK</span>
+              <span class="feature-symbol" aria-hidden="true">◔</span>
+            </header>
+
+            <h3>Få indblik i dit lager</h3>
+
+            <p>
+              Se samlet antal nøgler, den samlede vægt og hvilke primære
+              fibertyper der fylder mest i din samling.
+            </p>
+
+            <figure>
+              <img
+                src="assets/statistics.png"
+                alt="Statistikvisning i Awesome Garn"
+                loading="lazy"
+              />
+            </figure>
+          </article>
         </div>
-        <div class="floating-yarn yarn-one">🧶</div>
-        <div class="floating-yarn yarn-two">🧶</div>
-      </div>
-    </section>
+      </section>
 
-    <div class="trust-strip">
-      <span>ET ENKELT VÆRKTØJ TIL GARNENTUSIASTER</span><i></i>
-      <span>REGISTRÉR</span><i></i><span>ORGANISÉR</span><i></i><span>FÅ OVERBLIK</span>
-    </div>
+      <!-- Redigering og vedligeholdelse -->
+      <section
+        class="manage-band"
+        id="altid-opdateret"
+        aria-labelledby="manage-title"
+      >
+        <div class="manage-copy">
+          <p class="section-kicker">ALTID OPDATERET</p>
 
-    <section class="intro section" id="om-programmet">
-      <div class="section-kicker">MØD AWESOME GARN</div>
-      <div class="intro-grid">
-        <h2>Et bedre overblik.<br><em>Mere plads til kreativitet.</em></h2>
-        <div>
-          <p>Har du garn liggende i mange forskellige farver, kvaliteter og mængder? Awesome Garn hjælper dig med at holde styr på din samling i et samlet garnregister.</p>
-          <p>Registrér de oplysninger, der betyder noget for dig, og brug søgning og filtre til hurtigt at finde det garn, der passer til dit næste projekt.</p>
+          <h2 id="manage-title">
+            Din samling ændrer sig.<br />
+            <em>Det gør dit overblik også.</em>
+          </h2>
+
+          <p>
+            Du kan redigere oplysninger, hvis noget ændrer sig, eller slette
+            garn, du ikke længere har. På den måde kan dit garnregister følge
+            med din samling.
+          </p>
+
+          <a class="text-link" href="download.html">
+            Kom i gang med Awesome Garn
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
-      </div>
-    </section>
 
-    <section class="features section" id="funktioner">
-      <div class="section-heading">
-        <div><div class="section-kicker">FUNKTIONER</div><h2>Alt dit garn.<br><em>Ét samlet overblik.</em></h2></div>
-        <p>De vigtigste værktøjer til at organisere din garnsamling – samlet i ét program.</p>
-      </div>
-      <div class="feature-grid">
-        <article class="feature-card feature-large">
-          <div class="feature-top"><span class="feature-number">01 / OVERBLIK</span><span class="feature-symbol">▤</span></div>
-          <h3>Se hele din samling</h3>
-          <p>Få en samlet oversigt over dine garner med oplysninger om farve, vægt, længde, materiale, producent, pindestørrelse og vaskeanvisning.</p>
-          <img src="assets/overview.png" alt="Garnoversigten i Awesome Garn">
-        </article>
-        <article class="feature-card">
-          <div class="feature-top"><span class="feature-number">02 / REGISTRERING</span><span class="feature-symbol">＋</span></div>
-          <h3>Registrér garn nemt</h3>
-          <p>Tilføj nye garner med en enkel formular. Udfyld de obligatoriske oplysninger, og tilføj ekstra detaljer, når du har dem.</p>
-          <img src="assets/add-yarn.png" alt="Formular til registrering af garn">
-        </article>
-        <article class="feature-card">
-          <div class="feature-top"><span class="feature-number">03 / FILTRERING</span><span class="feature-symbol">⌕</span></div>
-          <h3>Find præcis det garn</h3>
-          <p>Brug søgning og filtre til at finde garn efter blandt andet farve, materiale, producent og pindetykkelse.</p>
-          <img src="assets/filtering.png" alt="Filtrering af garn i programmet">
-        </article>
-        <article class="feature-card">
-          <div class="feature-top"><span class="feature-number">04 / STATISTIK</span><span class="feature-symbol">◔</span></div>
-          <h3>Få indblik i dit lager</h3>
-          <p>Se samlet antal nøgler, den samlede vægt og hvilke primære fibertyper der fylder mest i din samling.</p>
-          <img src="assets/statistics.png" alt="Statistikvisning i Awesome Garn">
-        </article>
-      </div>
-    </section>
+        <figure class="manage-image">
+          <img
+            src="assets/edit-yarn.png"
+            alt="Redigering af garnoplysninger i Awesome Garn"
+            loading="lazy"
+          />
+        </figure>
+      </section>
 
-    <section class="manage-band" id="altid-opdateret">
-      <div class="manage-copy">
-        <div class="section-kicker">ALTID OPDATERET</div>
-        <h2>Din samling ændrer sig.<br><em>Det gør dit overblik også.</em></h2>
-        <p>Du kan redigere oplysninger, hvis noget ændrer sig, eller slette garn, du ikke længere har. På den måde kan dit garnregister følge med din samling.</p>
-        <a class="text-link" href="download.html">Kom i gang med Awesome Garn <span>→</span></a>
-      </div>
-      <div class="manage-image"><img src="assets/edit-yarn.png" alt="Redigering af garnoplysninger i Awesome Garn"></div>
-    </section>
+      <!-- FAQ -->
+      <section
+        class="faq-section section"
+        id="faq"
+        aria-labelledby="faq-title"
+      >
+        <header class="section-heading faq-heading">
+          <div>
+            <p class="section-kicker">HAR DU SPØRGSMÅL?</p>
 
-    <section class="closing-cta">
-      <div class="cta-yarn">🧶</div>
-      <div class="section-kicker">KLAR TIL AT FÅ OVERBLIK?</div>
-      <h2>Gør plads til det næste<br><em>kreative projekt.</em></h2>
-      <p>Start med at samle din garnsamling i Awesome Garn.</p>
-      <a class="button dark" href="download.html">Gå til download <span>↓</span></a>
-    </section>
-  </main>
+            <h2 id="faq-title">
+              Ofte stillede <em>spørgsmål.</em>
+            </h2>
+          </div>
 
-  <footer>
-    <a class="footer-brand" href="index.html"><img src="assets/Top logo.png" alt="Awesome Garn"></a>
-    <span>Dit garn. Dit overblik.</span>
-    <a href="download.html">Download</a>
-    <small>© 2026 Awesome Garn</small>
-  </footer>
-</body>
+          <p>
+            Her finder du svar på nogle af de mest almindelige spørgsmål om
+            Awesome Garn.
+          </p>
+        </header>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>
+              <button
+                class="faq-question"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-answer-1"
+              >
+                Hvad kan jeg bruge Awesome Garn til?
+                <span class="faq-indicator" aria-hidden="true">+</span>
+              </button>
+            </h3>
+
+            <div class="faq-answer" id="faq-answer-1" hidden>
+              <p>
+                Awesome Garn hjælper dig med at registrere og organisere din
+                garnsamling, så du kan holde styr på blandt andet farver,
+                materialer, mængder og pindestørrelser.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button
+                class="faq-question"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-answer-2"
+              >
+                Hvilke oplysninger kan jeg gemme om mit garn?
+                <span class="faq-indicator" aria-hidden="true">+</span>
+              </button>
+            </h3>
+
+            <div class="faq-answer" id="faq-answer-2" hidden>
+              <p>
+                Du kan registrere oplysninger som farve, vægt, længde,
+                materiale, producent, pindestørrelse og vaskeanvisning.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button
+                class="faq-question"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-answer-3"
+              >
+                Kan jeg rette eller slette garn, jeg allerede har registreret?
+                <span class="faq-indicator" aria-hidden="true">+</span>
+              </button>
+            </h3>
+
+            <div class="faq-answer" id="faq-answer-3" hidden>
+              <p>
+                Ja. Du kan redigere oplysningerne om et garn eller slette det
+                fra dit register, hvis du ikke længere har det.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button
+                class="faq-question"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-answer-4"
+              >
+                Kan jeg finde bestemte garner i min samling?
+                <span class="faq-indicator" aria-hidden="true">+</span>
+              </button>
+            </h3>
+
+            <div class="faq-answer" id="faq-answer-4" hidden>
+              <p>
+                Ja. Du kan bruge søgefunktionen og filtrene til at finde garn
+                ud fra blandt andet farve, materiale, producent og
+                pindetykkelse.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button
+                class="faq-question"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-answer-5"
+              >
+                Hvornår kan jeg downloade programmet?
+                <span class="faq-indicator" aria-hidden="true">+</span>
+              </button>
+            </h3>
+
+            <div class="faq-answer" id="faq-answer-5" hidden>
+              <p>
+                Downloadfilen er endnu ikke tilgængelig. På
+                <a href="download.html">downloadsiden</a> kan du tilmelde dig
+                med din e-mail og få besked, når programmet er klar.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Afsluttende call to action -->
+      <section class="closing-cta" aria-labelledby="closing-title">
+        <span class="cta-yarn" aria-hidden="true">🧶</span>
+
+        <p class="section-kicker">KLAR TIL AT FÅ OVERBLIK?</p>
+
+        <h2 id="closing-title">
+          Gør plads til det næste<br />
+          <em>kreative projekt.</em>
+        </h2>
+
+        <p>
+          Start med at samle din garnsamling i Awesome Garn.
+        </p>
+
+        <a class="button dark" href="download.html">
+          Gå til download
+          <span aria-hidden="true">↓</span>
+        </a>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <a
+        class="footer-brand"
+        href="index.html"
+        aria-label="Awesome Garn – forsiden"
+      >
+        <img src="assets/Top logo.png" alt="Awesome Garn" />
+      </a>
+
+      <span>Dit garn. Dit overblik.</span>
+
+      <a href="download.html">Download</a>
+
+      <small>
+        © <span class="current-year"></span> Awesome Garn
+      </small>
+    </footer>
+  </body>
 </html>

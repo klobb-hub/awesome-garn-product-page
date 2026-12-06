@@ -1,114 +1,183 @@
+
 <!doctype html>
 <html lang="da">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+
     <meta name="theme-color" content="#FCEBE5" />
+    <meta
+      name="description"
+      content="Download Awesome Garn, eller tilmeld dig og få besked, når programmet er klar."
+    />
+
     <title>Download – Awesome Garn</title>
+
     <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
   </head>
 
   <body>
+    <!-- Skip link til tastaturnavigation -->
+    <a class="skip-link" href="#main-content">
+      Spring til hovedindhold
+    </a>
+
+    <!-- Header og navigation -->
     <header class="site-header">
-      <a class="brand" href="index.html" aria-label="Awesome Garn forside">
+      <a class="brand" href="index.html" aria-label="Awesome Garn – forsiden">
         <img src="assets/Top logo.png" alt="Awesome Garn" />
       </a>
-      <nav aria-label="Hovednavigation">
+
+      <nav class="main-navigation" aria-label="Hovednavigation">
         <a href="index.html">Forside</a>
-        <a class="active" href="download.html">Download programmet</a>
+        <a href="download.html" aria-current="page">
+          Download programmet
+        </a>
       </nav>
     </header>
 
-    <main class="download-main">
-      <div class="download-hero">
-        <div class="section-kicker">AWESOME GARN / DOWNLOAD</div>
-        <h1>Dit garnlager.<br /><em>Lige ved hånden.</em></h1>
+    <main class="download-main" id="main-content">
+      <!-- Introduktion til downloadsiden -->
+      <header class="download-hero">
+        <p class="section-kicker">AWESOME GARN / DOWNLOAD</p>
+
+        <h1>
+          Dit garnlager.<br />
+          <em>Lige ved hånden.</em>
+        </h1>
+
         <p>
           Her kan du hente Awesome Garn og komme i gang med at organisere din
           garnsamling.
         </p>
-      </div>
+      </header>
 
-      <section class="download-card">
-        <div class="download-icon">↓</div>
+      <!-- Downloadinformation -->
+      <article class="download-card" aria-labelledby="download-title">
+        <span class="download-icon" aria-hidden="true">↓</span>
+
         <div class="download-info">
           <span class="download-label">AWESOME GARN</span>
-          <h2>Download programmet</h2>
+
+          <h2 id="download-title">Download programmet</h2>
+
           <p>
             Programfilen bliver gjort tilgængelig her, når den endelige version
             er klar.
           </p>
-          <div class="download-meta">
-            <span>Version: Afventer endelig udgivelse</span
-            ><span>Platform: Afventer</span>
-          </div>
+
+          <ul class="download-meta">
+            <li>Version: Afventer endelig udgivelse</li>
+            <li>Platform: Afventer</li>
+          </ul>
         </div>
+
         <div class="download-action">
-          <button class="button disabled" disabled>
-            Download ikke tilgængelig endnu</button
-          ><small
-            >Downloadlink indsættes, når programfilen (.jar eller installer) er
-            klar.</small
-          >
+          <button class="button disabled" type="button" disabled>
+            Download ikke tilgængelig endnu
+          </button>
+
+          <small>
+            Downloadlink indsættes, når programfilen (.jar eller installer) er
+            klar.
+          </small>
         </div>
+      </article>
+
+      <!-- E-mailtilmelding -->
+      <section
+        class="signup-section"
+        aria-labelledby="signup-title"
+      >
+        <header class="signup-content">
+          <span class="download-label">VÆR BLANDT DE FØRSTE</span>
+
+          <h2 id="signup-title">Få besked, når vi er klar!</h2>
+
+          <p>
+            Glæder du dig til at prøve Awesome Garn? Tilmeld dig med din
+            e-mail, så giver vi dig besked, så snart programmet er klar til
+            download.
+          </p>
+        </header>
+
+        <form class="signup-form" id="signup-form">
+          <label for="signup-email">
+            Din e-mailadresse
+          </label>
+
+          <div class="signup-input-group">
+            <input
+              type="email"
+              id="signup-email"
+              name="email"
+              placeholder="din@email.dk"
+              autocomplete="email"
+              inputmode="email"
+              required
+            />
+
+            <button
+              type="submit"
+              class="button"
+              id="signup-submit"
+            >
+              Tilmeld mig
+            </button>
+          </div>
+
+          <fieldset class="signup-consent">
+            <legend>Samtykke</legend>
+
+            <label>
+              <input
+                type="checkbox"
+                name="consent"
+                value="yes"
+                required
+              />
+
+              <span>
+                Jeg accepterer at modtage en e-mail, når Awesome Garn er klar
+                til download.
+              </span>
+            </label>
+          </fieldset>
+
+          <p
+            id="signup-message"
+            class="signup-message"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+            tabindex="-1"
+          ></p>
+        </form>
+
+        <small class="signup-note">
+          Du modtager kun en besked, når programmet er klar.
+        </small>
       </section>
-      
-<section class="signup-section">
-  <div class="signup-content">
-    <span class="download-label">VÆR BLANDT DE FØRSTE</span>
-    <h2>Få besked, når vi er klar!</h2>
-    <p>
-      Glæder du dig til at prøve Awesome Garn? Tilmeld dig med din e-mail,
-      så giver vi dig besked, så snart programmet er klar til download.
-    </p>
-
-    <form
-      class="signup-form"
-      action="https://formspree.io/f/xaejybkk"
-      method="POST"
-    >
-      <input
-        type="hidden"
-        name="_subject"
-        value="Ny tilmelding til Awesome Garn"
-      />
-
-      <label for="signup-email">Din e-mailadresse</label>
-      <div class="signup-input-group">
-        <input
-          type="email"
-          id="signup-email"
-          name="email"
-          placeholder="din@email.dk"
-          autocomplete="email"
-          required
-        />
-        <button type="submit" class="button">
-          Tilmeld mig
-        </button>
-      </div>
-
-      <label class="signup-consent">
-        <input type="checkbox" name="consent" value="yes" required />
-        <span>
-          Jeg accepterer at modtage en e-mail, når Awesome Garn er klar
-          til download.
-        </span>
-      </label>
-    </form>
-
-    <small class="signup-note">
-      Du modtager kun en besked, når programmet er klar.
-    </small>
-  </div>
-</section>
-
     </main>
-    <footer>
-      <a class="footer-brand" href="index.html"
-        ><img src="assets/Top logo.png" alt="Awesome Garn" /></a
-      ><span>Dit garn. Dit overblik.</span><a href="index.html">Produktside</a
-      ><small>© 2026 Awesome Garn</small>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <a
+        class="footer-brand"
+        href="index.html"
+        aria-label="Awesome Garn – forsiden"
+      >
+        <img src="assets/Top logo.png" alt="Awesome Garn" />
+      </a>
+
+      <span>Dit garn. Dit overblik.</span>
+
+      <a href="index.html">Produktside</a>
+
+      <small>
+        © <span class="current-year"></span> Awesome Garn
+      </small>
     </footer>
   </body>
 </html>
