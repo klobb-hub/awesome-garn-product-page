@@ -1,3 +1,4 @@
+
 "use strict";
 
 /**
@@ -107,23 +108,41 @@ function initializeSignupForm() {
       const result = await response.json();
 
       if (result.success) {
+        // Vis takke-besked.
         message.textContent =
           "Tak for din tilmelding! Vi giver dig besked, når Awesome Garn er klar.";
         message.classList.add("success");
 
-        signupForm.reset();
+        // Skjul formularens felter, så man ikke kan tilmelde sig igen.
+        emailInput.closest(".signup-input-group").hidden = true;
+        consentInput.closest(".signup-consent").hidden = true;
+        signupForm.querySelector('label[for="signup-email"]').hidden = true;
+
+        // Behold knappen deaktiveret.
+        submitButton.textContent = "Du er tilmeldt!";
+        submitButton.disabled = true;
+
+        // Giv fokus til beskeden.
+        message.setAttribute("tabindex", "-1");
+        message.focus();
+
       } else {
+        // Vis fejlbesked, hvis tilmeldingen ikke lykkedes.
         message.textContent =
           result.message || "Tilmeldingen kunne ikke gennemføres.";
         message.classList.add("error");
+
+        submitButton.disabled = false;
+        submitButton.textContent = "Tilmeld mig";
       }
+
     } catch (error) {
       console.error("Fejl ved tilmelding:", error);
 
       message.textContent =
         "Vi kunne ikke bekræfte din tilmelding. Prøv igen senere.";
       message.classList.add("error");
-    } finally {
+
       submitButton.disabled = false;
       submitButton.textContent = "Tilmeld mig";
     }
