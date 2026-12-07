@@ -1,4 +1,3 @@
-
 "use strict";
 
 /**
@@ -108,6 +107,7 @@ function initializeSignupForm() {
       const result = await response.json();
 
       if (result.success) {
+
         // Vis takke-besked.
         message.textContent =
           "Tak for din tilmelding! Vi giver dig besked, når Awesome Garn er klar.";
@@ -127,6 +127,7 @@ function initializeSignupForm() {
         message.focus();
 
       } else {
+
         // Vis fejlbesked, hvis tilmeldingen ikke lykkedes.
         message.textContent =
           result.message || "Tilmeldingen kunne ikke gennemføres.";
